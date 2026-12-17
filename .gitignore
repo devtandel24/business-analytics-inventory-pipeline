@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/*.db
+data/raw_*.csv
+data/processed_*.csv
+data/*_transactions.csv
+data/*_records.csv
+outputs/*.db
+.DS_Store

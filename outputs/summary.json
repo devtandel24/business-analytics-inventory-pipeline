@@ -1,0 +1,37 @@
+{
+  "data_note": "Fully synthetic inventory records generated in December 2026.",
+  "records": 20000,
+  "date_range": [
+    "2025-01-01",
+    "2026-02-04"
+  ],
+  "validation": {
+    "input_rows": 20000,
+    "rows_after_type_validation": 20000,
+    "rows_after_range_validation": 20000,
+    "rows_after_deduplication": 20000
+  },
+  "total_units_sold": 101714,
+  "total_revenue_synthetic": 11492208.86,
+  "stockout_records": 4,
+  "forecast": {
+    "target": "total units sold per day across all SKUs and stores, one-step-ahead",
+    "train_days": 340,
+    "test_days": 60,
+    "ridge_regression": {
+      "mae": 36.19,
+      "rmse": 44.26,
+      "mape_pct": 12.77
+    },
+    "moving_average_7d_baseline": {
+      "mae": 35.16,
+      "rmse": 43.07,
+      "mape_pct": 13.28
+    },
+    "mean_daily_units_test_period": 277.47
+  },
+  "reorder_lines": 100,
+  "lines_needing_reorder": 72,
+  "estimated_total_reorder_cost_synthetic": 103122.0,
+  "original_project_note": "The original iNeuron project reported $50K inventory cost reduction. That figure is not reproduced or claimed by this synthetic rebuild."
+}
